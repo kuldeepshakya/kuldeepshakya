@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0f172a,100:1e3a8a&text=Kuldeep%20Shakya&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Backend%20Architect%20%C2%B7%20Engineering%20Lead%20%C2%B7%20AI%20%26%20Automation&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Kuldeep Shakya" />
+<h1>Kuldeep Shakya</h1>
+<p><b>Backend Architect · Engineering Lead · AI &amp; Automation</b></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=620&lines=Python+%C2%B7+FastAPI+%C2%B7+Kafka+%C2%B7+Redis+%C2%B7+MongoDB;Event-driven+backends+built+for+uptime;LLM-powered+products%2C+shipped+to+production" alt="Typing intro" />
 
@@ -92,13 +93,13 @@ High-performance backend services and AI/automation pipelines: async APIs, event
 
 <img src="https://streak-stats.demolab.com?user=kuldeepshakya&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=7D8590&currStreakNum=7D8590&sideNums=7D8590&dates=7D8590" alt="Contribution streak" />
 
-<sub>Stats cards reflect public activity. Most of my work ships from private repositories, so the streak and activity graph tell the fuller story.</sub>
+<sub>Stats cards reflect public activity. Most of my work ships from private repositories, so the streak card and contribution calendar tell the fuller story.</sub>
 
 </div>
 
 ## 📈 Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kuldeepshakya&bg_color=00000000&color=7d8590&line=3b82f6&point=3b82f6&area=true&area_color=3b82f6&hide_border=true" alt="Contribution activity graph" />
+2,400+ contributions in the past year, almost all in private repositories. The full contribution calendar sits right below this README.
 
 ## 🌱 Currently Exploring
 
@@ -113,7 +114,5 @@ Agentic AI workflows, LLM evaluation, and AI-assisted autonomous development, wh
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shakyakuldeep)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kuldeep.srmgpc@gmail.com)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-9426-687X)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:1e3a8a,100:0f172a&section=footer" width="100%" alt="" />
 
 </div>
