@@ -14,13 +14,73 @@
 
 ## About me
 
-I design and ship **production backend systems**: event-driven services, real-time alerting and LLM-powered platforms. I've led engineering teams since 2017, and before that I ran ATM network operations, so I build for uptime, observability and the people on call.
+I design and ship **production backend systems**: event-driven services, real-time alerting and LLM-powered platforms. I've been building software since 2013 and today lead development at Transaction Solutions International, architecting the platforms behind White Label and Brown Label ATM operations. I build for uptime, observability and the people on call.
 
 My core is **Python** (FastAPI, Kafka, Redis, MongoDB) with deep roots in **.NET and SQL Server**, and React/TypeScript when a product needs a UI. Most of my work ships from **private repositories**: 2,400+ contributions in the past year.
 
 - 🏗️ Architecting **People Core**, an AI-native HRMS / EOR platform
-- 👥 Leading a team of 5+ engineers from spec to release
+- 👥 Leading the development team from spec to release
 - 🤖 Building LLM features on the Anthropic API
+
+## Experience
+
+### Transaction Solutions International (India) Pvt Ltd
+<sub>Mar 2018 – Present · Delhi, India</sub>
+
+<details open>
+<summary><b>Senior Manager</b> · Apr 2024 – Present</summary>
+<br />
+
+Lead architecture and delivery of a White Label ATM operations platform (franchisee onboarding, site readiness, cash indenting, billing) and a Brown Label ATM management system, combining team leadership with hands-on architecture and code.
+
+- Built the Brown Label pipeline: ATM-switch feeds published to **Apache Kafka**, Python services on **MongoDB** and **Redis**, React frontend
+- Designed a bitemporal, append-only billing and rate model with immutable revenue snapshots and overlap-safe rate validation
+- Optimized **SQL Server → MongoDB** sync pipelines: `ROW_NUMBER()` dedup, generator-based batching, calculations pushed into SQL
+- Architected a Firebase Cloud Messaging notification service with a two-phase MongoDB audit trail
+- Own production reliability: code reviews, root-cause fixes, and restoring database service after a storage failure
+
+</details>
+
+<details>
+<summary><b>Manager</b> · Oct 2021 – Mar 2024</summary>
+<br />
+
+- Managed web applications and services across **Python/Flask** and **ASP.NET Core**
+- Designed REST APIs and data models on MongoDB and SQL Server; shaped web architecture for new and existing apps
+
+</details>
+
+<details>
+<summary><b>Assistant Manager</b> · Mar 2018 – Sep 2021</summary>
+<br />
+
+- Built enterprise apps end to end with **ASP.NET MVC/Core, C#, Angular and SQL Server**
+- Started building in Python alongside .NET, the foundation for later Flask work
+
+</details>
+
+### Earlier roles
+
+<details>
+<summary><b>Sr. Software Engineer</b>, Shri Balajee Software &amp; Services · Feb 2014 – Mar 2018</summary>
+<br />
+
+- Owned complete modules in **ASP.NET MVC, C#, jQuery and SQL Server**, from database design to UI
+
+</details>
+
+<details>
+<summary><b>Software Engineer</b>, Cloudwev Technology · Jul 2013 – Feb 2014</summary>
+<br />
+
+- Built web features with ASP.NET MVC, C# and SQL Server across the full development cycle
+
+</details>
+
+## Education
+
+- 🎓 **MCA, Computer Software Engineering** · Dr. A.P.J. Abdul Kalam Technical University · 2010 – 2013
+- 🎓 **B.Sc., Computer Science** · Dr. Bhim Rao Ambedkar University, Agra · 2006 – 2009
 
 ## Tech stack
 
@@ -97,7 +157,7 @@ Helps landlords run their portfolios and stay compliant, with privacy and audita
 <summary>🏧 <b>ATM360 + Travis</b> — Uptime, ticketing and real-time security for ATM networks</summary>
 <br />
 
-Operations software for bank-owned and white-label ATM fleets, built by someone who used to run them.
+Operations software for bank-owned and white-label ATM fleets, built for the teams who keep them running.
 
 - **ATM360:** feed ingestion, automated ticketing and uptime monitoring
 - **Travis:** real-time security alerts from the field
