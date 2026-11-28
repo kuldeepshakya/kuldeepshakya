@@ -1,0 +1,63 @@
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/readme-cards.yml
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    env:
+      # Add a classic PAT (scopes: repo, read:user) as the GRS_TOKEN secret to include private stats.
+      # Without it, the cards fall back to public-only data.
+      CARD_TOKEN: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stats card (light)
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          path: profile/stats-light.svg
+          token: ${{ env.CARD_TOKEN }}
+          options: "username=kuldeepshakya&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&ring_color=0969da&text_color=1f2328"
+
+      - name: Stats card (dark)
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          path: profile/stats-dark.svg
+          token: ${{ env.CARD_TOKEN }}
+          options: "username=kuldeepshakya&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&ring_color=58a6ff&text_color=e6edf3"
+
+      - name: Top languages (light)
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          path: profile/langs-light.svg
+          token: ${{ env.CARD_TOKEN }}
+          options: "username=kuldeepshakya&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0969da&text_color=1f2328"
+
+      - name: Top languages (dark)
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          path: profile/langs-dark.svg
+          token: ${{ env.CARD_TOKEN }}
+          options: "username=kuldeepshakya&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=e6edf3"
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "chore: refresh README cards" || exit 0
+          git push
