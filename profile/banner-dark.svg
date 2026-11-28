@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Kuldeep Shakya</title>
+<desc id="d">Backend Architect and Engineering Lead, AI and Automation. Core stack: Python, FastAPI, Kafka, Redis, MongoDB, .NET, SQL Server, LLMs.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0f1b2e"/></linearGradient>
+<radialGradient id="g1" cx="0.85" cy="0.15" r="0.55"><stop offset="0" stop-color="#1f6feb" stop-opacity="0.35"/><stop offset="1" stop-color="#1f6feb" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0.1" cy="1" r="0.5"><stop offset="0" stop-color="#2ea043" stop-opacity="0.18"/><stop offset="1" stop-color="#2ea043" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#30363d"/></pattern>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.6"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+<clipPath id="clip"><rect width="1200" height="300" rx="16"/></clipPath>
+<mask id="m"><rect width="1200" height="300" fill="url(#fade)"/></mask>
+</defs>
+<style>
+.name{font:700 56px/1 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-1px}
+.role{font:600 22px/1 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#58a6ff}
+.sub{font:400 18px/1 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9198a1}
+.chip{font:600 14px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.rise{opacity:0;animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.2s}.d3{animation-delay:.35s}.d4{animation-delay:.5s}
+.pulse{transform-origin:84px 177px;animation:pulse 2.4s ease-in-out infinite}
+.glow{animation:drift 9s ease-in-out infinite alternate}
+.flow{animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-40}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:0;transform:scale(2.2)}}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-40px,18px)}}
+@media (prefers-reduced-motion:reduce){.rise,.pulse,.glow,.flow{animation:none;opacity:1}.pulse{opacity:0}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="300" fill="url(#bg)"/>
+<rect class="glow" width="1200" height="300" fill="url(#g1)"/>
+<rect width="1200" height="300" fill="url(#g2)"/>
+<rect width="1200" height="300" fill="url(#dots)" mask="url(#m)" opacity="0.7"/>
+<g aria-hidden="true"><line x1="900" y1="90" x2="1010" y2="150" stroke="#30363d" stroke-width="2"/><line class="flow" x1="900" y1="90" x2="1010" y2="150" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 14" stroke-linecap="round"/><line x1="900" y1="210" x2="1010" y2="150" stroke="#30363d" stroke-width="2"/><line class="flow" x1="900" y1="210" x2="1010" y2="150" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 14" stroke-linecap="round"/><line x1="1010" y1="150" x2="1110" y2="90" stroke="#30363d" stroke-width="2"/><line class="flow" x1="1010" y1="150" x2="1110" y2="90" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 14" stroke-linecap="round"/><line x1="1010" y1="150" x2="1110" y2="210" stroke="#30363d" stroke-width="2"/><line class="flow" x1="1010" y1="150" x2="1110" y2="210" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 14" stroke-linecap="round"/><circle cx="900" cy="90" r="14" fill="#161b22" stroke="#30363d" stroke-width="2"/><circle cx="900" cy="90" r="4" fill="#58a6ff" opacity="0.8"/><circle cx="1010" cy="150" r="22" fill="#161b22" stroke="#58a6ff" stroke-width="2"/><circle cx="1010" cy="150" r="7" fill="#58a6ff"/><circle cx="900" cy="210" r="14" fill="#161b22" stroke="#30363d" stroke-width="2"/><circle cx="900" cy="210" r="4" fill="#58a6ff" opacity="0.8"/><circle cx="1110" cy="90" r="14" fill="#161b22" stroke="#30363d" stroke-width="2"/><circle cx="1110" cy="90" r="4" fill="#58a6ff" opacity="0.8"/><circle cx="1110" cy="210" r="14" fill="#161b22" stroke="#30363d" stroke-width="2"/><circle cx="1110" cy="210" r="4" fill="#58a6ff" opacity="0.8"/></g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#30363d"/>
+<g class="rise d1"><text x="96" y="104" class="name">Kuldeep Shakya</text></g>
+<g class="rise d2"><text x="96" y="146" class="role">Backend Architect &amp; Engineering Lead</text></g>
+<g class="rise d3"><circle cx="84" cy="177" r="5" fill="#3fb950"/><circle class="pulse" cx="84" cy="177" r="5" fill="#3fb950"/><text x="98" y="183" class="sub">AI &amp; Automation · Shipping production systems since 2017</text></g>
+<g class="rise d4"><g transform="translate(96 222)"><rect width="83" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="41.5" y="21" text-anchor="middle" class="chip">Python</text></g><g transform="translate(189 222)"><rect width="92" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="46.0" y="21" text-anchor="middle" class="chip">FastAPI</text></g><g transform="translate(291 222)"><rect width="74" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="37.0" y="21" text-anchor="middle" class="chip">Kafka</text></g><g transform="translate(375 222)"><rect width="74" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="37.0" y="21" text-anchor="middle" class="chip">Redis</text></g><g transform="translate(459 222)"><rect width="92" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="46.0" y="21" text-anchor="middle" class="chip">MongoDB</text></g><g transform="translate(561 222)"><rect width="64" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="32.0" y="21" text-anchor="middle" class="chip">.NET</text></g><g transform="translate(635 222)"><rect width="120" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="60.0" y="21" text-anchor="middle" class="chip">SQL Server</text></g><g transform="translate(765 222)"><rect width="64" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="32.0" y="21" text-anchor="middle" class="chip">LLMs</text></g></g>
+</svg>
