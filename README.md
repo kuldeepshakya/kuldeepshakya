@@ -1,118 +1,151 @@
 <div align="center">
 
-<h1>Kuldeep Shakya</h1>
-<p><b>Backend Architect · Engineering Lead · AI &amp; Automation</b></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/banner-dark.svg" />
+  <img src="./profile/banner-light.svg" width="100%" alt="Kuldeep Shakya — Backend Architect & Engineering Lead, AI & Automation" />
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=620&lines=Python+%C2%B7+FastAPI+%C2%B7+Kafka+%C2%B7+Redis+%C2%B7+MongoDB;Event-driven+backends+built+for+uptime;LLM-powered+products%2C+shipped+to+production" alt="Typing intro" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&height=44&lines=Event-driven+backends+on+Kafka+%26+Redis;LLM-powered+products%2C+shipped+to+production;Python+%2B+.NET+%C2%B7+MongoDB+%2B+SQL+Server;Leading+engineers+from+spec+to+release" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=0969DA&center=true&vCenter=true&width=640&height=44&lines=Event-driven+backends+on+Kafka+%26+Redis;LLM-powered+products%2C+shipped+to+production;Python+%2B+.NET+%C2%B7+MongoDB+%2B+SQL+Server;Leading+engineers+from+spec+to+release" width="640" height="44" alt="Event-driven backends on Kafka and Redis. LLM-powered products, shipped to production. Python and .NET, MongoDB and SQL Server. Leading engineers from spec to release." />
+</picture>
 
 </div>
 
-## 👋 About Me
+## About me
 
-I'm a **backend architect and engineering lead** who designs and ships production systems in Python: event-driven services, real-time alerting, and AI-powered platforms. I've led engineering teams since 2017. Before writing code full-time I ran ATM network operations, so I build for uptime, observability and the people on call. My best work lives in **private repositories**: 2,400+ contributions in the past year, almost all of it production code.
+I design and ship **production backend systems**: event-driven services, real-time alerting and LLM-powered platforms. I've led engineering teams since 2017, and before that I ran ATM network operations, so I build for uptime, observability and the people on call.
+
+My core is **Python** (FastAPI, Kafka, Redis, MongoDB) with deep roots in **.NET and SQL Server**, and React/TypeScript when a product needs a UI. Most of my work ships from **private repositories**: 2,400+ contributions in the past year.
 
 - 🏗️ Architecting **People Core**, an AI-native HRMS / EOR platform
 - 👥 Leading a team of 5+ engineers from spec to release
-- 🤖 Shipping LLM features with the Anthropic API
-- ⚡ Building event-driven pipelines with Kafka and Redis
+- 🤖 Building LLM features on the Anthropic API
 
-## 🛠️ Tech Stack
+## Tech stack
 
-**Backend**
+<details open>
+<summary><b>Backend &amp; AI</b> — Python, FastAPI, Kafka, LLMs</summary>
+<br />
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square&logo=openapiinitiative&logoColor=white)
-
-**Data & Messaging**
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**AI & Automation**
+![REST APIs](https://img.shields.io/badge/REST_APIs-0369A1?style=flat-square&logo=openapiinitiative&logoColor=white)
 ![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat-square&logo=anthropic&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLM_Integration-7C3AED?style=flat-square&logo=openai&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-6D28D9?style=flat-square&logo=claude&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-B45309?style=flat-square&logo=scikitlearn&logoColor=white)
 
-**Frontend & Cloud**
+</details>
+
+<details>
+<summary><b>Databases &amp; .NET</b> — SQL Server, MongoDB, Redis, C#</summary>
+<br />
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-1B6B1B?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-2E7D32?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-B3261E?style=flat-square&logo=redis&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>Frontend &amp; Cloud</b> — React, TypeScript, AWS, Azure</summary>
+<br />
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5B3FD9?style=flat-square&logo=vite&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-0067B8?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-20232A?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-C8381F?style=flat-square&logo=git&logoColor=white)
 
-## 🚀 Featured Work
+</details>
 
-> Private repositories: architecture and outcomes shared here, code available on request.
+## Featured work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Private repositories: architecture and outcomes are shared here, code walkthroughs on request.
 
-### 🧑‍💼 People Core
-AI-native HRMS and Employer-of-Record platform: global workforce records, HR workflows and workforce intelligence, built module by module from a full SRS/SDD.
+<details>
+<summary>🧑‍💼 <b>People Core</b> — AI-native HRMS and Employer-of-Record platform</summary>
+<br />
 
-`Python` `TypeScript` `MongoDB` `LLMs`
+A workforce platform for hiring, onboarding and managing people across countries, with AI built into the core rather than bolted on.
 
-</td>
-<td width="50%" valign="top">
+- Global employee records, HR workflows and workforce intelligence
+- Built module by module from a full SRS/SDD, with spec-driven AI-assisted development
+- **Stack:** `Python` `TypeScript` `MongoDB` `LLMs`
 
-### 🏠 Propatea
-Landlord-operations and property-compliance platform for England, with UK GDPR-aware data handling, audit trails and role-based administration.
+</details>
 
-`FastAPI` `React (Vite)` `MongoDB` `AWS`
+<details>
+<summary>🏠 <b>Propatea</b> — Landlord operations and compliance platform for England</summary>
+<br />
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Helps landlords run their portfolios and stay compliant, with privacy and auditability designed in from day one.
 
-### 🏧 ATM360 + Travis
-ATM360 handles feed ingestion, ticketing and uptime monitoring for bank-owned and white-label ATM networks. Travis raises real-time security alerts from the field.
+- UK GDPR-aware data lifecycle, consent tracking and audit trails
+- Role hierarchy from a seeded Super Admin down to each managed role
+- **Stack:** `FastAPI` `React (Vite)` `MongoDB` `AWS`
 
-`Python` `Kafka` `Redis` `MongoDB`
+</details>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary>🏧 <b>ATM360 + Travis</b> — Uptime, ticketing and real-time security for ATM networks</summary>
+<br />
 
-### ⚙️ revolv & structen
-High-performance backend services and AI/automation pipelines: async APIs, event streaming and LLM-driven processing for production workloads.
+Operations software for bank-owned and white-label ATM fleets, built by someone who used to run them.
 
-`Python` `FastAPI` `Kafka` `LLMs`
+- **ATM360:** feed ingestion, automated ticketing and uptime monitoring
+- **Travis:** real-time security alerts from the field
+- **Stack:** `Python` `Kafka` `Redis` `MongoDB`
 
-</td>
-</tr>
-</table>
+</details>
 
-## 📊 GitHub Stats
+<details>
+<summary>⚙️ <b>revolv &amp; structen</b> — High-performance backend and AI automation pipelines</summary>
+<br />
+
+Backend services and automation pipelines that keep production workloads moving.
+
+- Async APIs, event streaming and LLM-driven processing
+- Built for throughput, observability and safe rollouts
+- **Stack:** `Python` `FastAPI` `Kafka` `LLMs`
+
+</details>
+
+## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kuldeepshakya&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=3b82f6&icon_color=3b82f6&text_color=7d8590" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeepshakya&layout=compact&hide_border=true&bg_color=00000000&title_color=3b82f6&text_color=7d8590" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+  <img src="./profile/stats-light.svg" height="170" alt="GitHub stats for kuldeepshakya" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/langs-dark.svg" />
+  <img src="./profile/langs-light.svg" height="170" alt="Most used languages" />
+</picture>
+<br />
 
-<img src="https://streak-stats.demolab.com?user=kuldeepshakya&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=7D8590&currStreakNum=7D8590&sideNums=7D8590&dates=7D8590" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kuldeepshakya&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9198A1&stroke=30363D" />
+  <img src="https://streak-stats.demolab.com?user=kuldeepshakya&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&sideLabels=1F2328&currStreakNum=1F2328&sideNums=1F2328&dates=59636E&stroke=D0D7DE" width="495" height="195" alt="Contribution streak for kuldeepshakya" />
+</picture>
 
-<sub>Stats cards reflect public activity. Most of my work ships from private repositories, so the streak card and contribution calendar tell the fuller story.</sub>
+<sub>Cards refresh daily via GitHub Actions. Most of my work ships from private repositories; the full contribution calendar is just below.</sub>
 
 </div>
 
-## 📈 Contribution Activity
-
-2,400+ contributions in the past year, almost all in private repositories. The full contribution calendar sits right below this README.
-
-## 🌱 Currently Exploring
-
-Agentic AI workflows, LLM evaluation, and AI-assisted autonomous development, where coding agents build production modules against written specs.
-
-> ⚡ **Fun fact:** I spent years keeping ATM networks running before I started writing the software that monitors them.
-
-## 🤝 Connect with Me
+## Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shakyakuldeep)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kuldeep.srmgpc@gmail.com)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-9426-687X)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shakyakuldeep)
+[![Email](https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kuldeep.srmgpc@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-4D7A10?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-9426-687X)
 
 </div>
