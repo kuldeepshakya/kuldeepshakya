@@ -154,6 +154,19 @@ Helps landlords run their portfolios and stay compliant, with privacy and audita
 </details>
 
 <details>
+<summary>💬 <b>Counsel Connect</b> — Student counselling platform with live sessions and seminars</summary>
+<br />
+
+Connects students with professional counsellors over text, voice and video, plus live seminars and group counselling.
+
+- 1:1 sessions over WebRTC and multi-party seminars on LiveKit
+- Wallet-based payments routed across Razorpay, Stripe and Paystack, with rewards, digital magazines and notifications
+- Role-based access for students, counsellors and admins, with optional admin MFA, audit logging and an AI chatbot
+- **Stack:** `FastAPI` `React 19 (Vite)` `MongoDB` `Redis` `LiveKit`
+
+</details>
+
+<details>
 <summary>🏧 <b>ATM360 + Travis</b> — Uptime, ticketing and real-time security for ATM networks</summary>
 <br />
 
