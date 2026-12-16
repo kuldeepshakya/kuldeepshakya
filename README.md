@@ -88,9 +88,9 @@ I work across the stack — **Python / FastAPI** and **.NET / C#** on the backen
 
 - **Technology leadership & architecture** — lead application architecture and software delivery across ATM and fintech platforms, making key technical decisions and guiding engineers through implementation.
 - **Engineering management** — manage and mentor a team of 10+ engineers, handling technical direction, sprint planning, estimation, code reviews, delivery and stakeholder coordination.
-- **ATM & enterprise applications** — lead engineering for the White Label ATM and Brown Label ATM platforms (onboarding, site readiness, cash management, indent generation, billing), plus the Travis and Eyeball Monitoring applications used in ATM operations.
+- **ATM & enterprise applications** — lead engineering for the White Label ATM and Brown Label ATM platforms (onboarding, site readiness, cash management, indent generation, billing), plus internal monitoring and operations applications used across ATM sites.
 - **Distributed systems & integration** — built the Brown Label ATM data-processing pipeline: ATM-switch feeds through **Apache Kafka** into Python services with **MongoDB** and **Redis**, and a **React** frontend for operational data and monitoring.
-- **Fintech & payment architecture** — designed **BulkPay**, a multi-department bulk bill-payment platform integrated with third-party payment APIs, with duplicate-payment prevention, atomic wallet reservation and centralized fund allocation.
+- **Fintech & payment architecture** — designed a multi-department bulk bill-payment platform integrated with third-party payment APIs, with duplicate-payment prevention, atomic wallet reservation and centralized fund allocation.
 - **Security & data** — backend-enforced role-based access control and audit logging; improved SQL Server ↔ MongoDB data integration for consistency, deduplication and performance.
 - **Production reliability** — own production troubleshooting: root-cause analysis, corrective fixes and database recovery.
 
