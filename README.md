@@ -8,8 +8,8 @@
 Python · .NET · React · FastAPI · Kafka · MongoDB · AI-assisted engineering
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&height=44&lines=Technology+Leader+%C2%B7+Solution+Architect+%C2%B7+Engineering+Manager;13%2B+years+across+fintech+%26+ATM+platforms;Python+%C2%B7+.NET+%C2%B7+React+%C2%B7+FastAPI+%C2%B7+Kafka+%C2%B7+MongoDB;AI-assisted+engineering%2C+shipped+to+production" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=0969DA&center=true&vCenter=true&width=680&height=44&lines=Technology+Leader+%C2%B7+Solution+Architect+%C2%B7+Engineering+Manager;13%2B+years+across+fintech+%26+ATM+platforms;Python+%C2%B7+.NET+%C2%B7+React+%C2%B7+FastAPI+%C2%B7+Kafka+%C2%B7+MongoDB;AI-assisted+engineering%2C+shipped+to+production" width="680" height="44" alt="Technology Leader, Solution Architect, Engineering Manager — 13+ years across fintech and ATM platforms" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&height=44&lines=Technology+Leader+%C2%B7+Solution+Architect+%C2%B7+Engineering+Manager;13%2B+years+across+fintech+%26+ATM+platforms;Python+%C2%B7+.NET+%C2%B7+React+%C2%B7+FastAPI+%C2%B7+Kafka+%C2%B7+MongoDB;AI-assisted+engineering%2C+shipped+to+production" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=0969DA&center=true&vCenter=true&width=820&height=44&lines=Technology+Leader+%C2%B7+Solution+Architect+%C2%B7+Engineering+Manager;13%2B+years+across+fintech+%26+ATM+platforms;Python+%C2%B7+.NET+%C2%B7+React+%C2%B7+FastAPI+%C2%B7+Kafka+%C2%B7+MongoDB;AI-assisted+engineering%2C+shipped+to+production" width="820" height="44" alt="Technology Leader, Solution Architect, Engineering Manager — 13+ years across fintech and ATM platforms" />
 </picture>
 
 <br />
