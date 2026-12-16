@@ -80,13 +80,11 @@ I work across the stack — **Python / FastAPI** and **.NET / C#** on the backen
 
 ## 💼 Experience
 
-### Transaction Solutions International (India) Pvt Ltd
-<sub>Delhi, India · Mar 2018 – Present</sub>
-<sub>Senior Manager – Software Engineering & Solution Architecture (Apr 2024 – Present) · Manager (Oct 2021 – Mar 2024) · Assistant Manager (Mar 2018 – Sep 2021)</sub>
-
 <details open>
-<summary><b>What I do</b></summary>
+<summary><b>Senior Manager – Software Engineering & Solution Architecture</b>, Transaction Solutions International (India) Pvt Ltd · Mar 2018 – Present</summary>
 <br />
+
+<sub>Role progression: Assistant Manager (Mar 2018 – Sep 2021) · Manager (Oct 2021 – Mar 2024) · Senior Manager (Apr 2024 – Present) · Delhi, India</sub>
 
 - **Technology leadership & architecture** — lead application architecture and software delivery across ATM and fintech platforms, making key technical decisions and guiding engineers through implementation.
 - **Engineering management** — manage and mentor a team of 10+ engineers, handling technical direction, sprint planning, estimation, code reviews, delivery and stakeholder coordination.
