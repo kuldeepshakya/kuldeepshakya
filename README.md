@@ -91,6 +91,7 @@ I work across the stack — **Python / FastAPI** and **.NET / C#** on the backen
 - **ATM & enterprise applications** — lead engineering for the White Label ATM and Brown Label ATM platforms (onboarding, site readiness, cash management, indent generation, billing), plus internal monitoring and operations applications used across ATM sites.
 - **Distributed systems & integration** — built the Brown Label ATM data-processing pipeline: ATM-switch feeds through **Apache Kafka** into Python services with **MongoDB** and **Redis**, and a **React** frontend for operational data and monitoring.
 - **Fintech & payment architecture** — designed a multi-department bulk bill-payment platform integrated with third-party payment APIs, with duplicate-payment prevention, atomic wallet reservation and centralized fund allocation.
+- **Delivery & collaboration** — own application deployment and release across environments, working with infrastructure, network and DevOps teams on environment readiness and dependencies; gather requirements from business stakeholders and translate them into technical solutions.
 - **Security & data** — backend-enforced role-based access control and audit logging; improved SQL Server ↔ MongoDB data integration for consistency, deduplication and performance.
 - **Production reliability** — own production troubleshooting: root-cause analysis, corrective fixes and database recovery.
 
